@@ -1,5 +1,5 @@
 # Setup
-Setting up the bot for attendance is pretty straingt forward
+Setting up the bot for attendance is pretty straight forward
 
 ## Creating the attendance roles
 Just like how you would create roles in a server, you need to create roles for attendance
