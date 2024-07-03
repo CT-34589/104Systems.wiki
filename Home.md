@@ -5,14 +5,14 @@
 # Before you begin
 The Bot is complex and requires some manual set up before it can be used. Some of the features are:
 
-Attendance Tracking
-Medbay Ticket System
-Logging
-Disciplinary Actions
-Music (Coming Soon)
-Leveling (Coming Soon)
-Infomation Panels
-Member Data request
+* Attendance Tracking
+* Medbay Ticket System
+* Logging
+* Disciplinary Actions
+* Music (Coming Soon)
+* Leveling (Coming Soon)
+* Infomation Panels
+* Member Data request
 This list is not exhaustive, but it should give you a good idea of what is included in the bot.
 
 # Credits
