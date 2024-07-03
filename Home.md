@@ -2,7 +2,7 @@
 
 104th Datacore is a bot designed specifically for the 104th Battalion Milsim to asist with documentation amongst other things.
 
-# Before you begin
+## Before you begin
 The Bot is complex and requires some manual set up before it can be used. Some of the features are:
 
 * Attendance Tracking
@@ -16,7 +16,7 @@ The Bot is complex and requires some manual set up before it can be used. Some o
 
 This list is not exhaustive, but it should give you a good idea of what is included in the bot.
 
-# Credits
+## Credits
 First of all, we would like to thank [Rapptz](https://github.com/Rapptz) for the original [discord.py](https://pypi.org/project/discord.py) library, and the py-cord team for the [py-cord](https://pypi.org/project/py-cord) library. Whic the bot was made in.
 
 We would also like to thank the [discord.js guide](https://discordjs.guide/), which inspired this guide style-wise, and the [original Pycord Guide](https://namantech.me/pycord), which inspired some content in this guide.
